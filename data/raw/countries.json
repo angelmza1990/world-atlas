@@ -2149,8 +2149,8 @@
                 "common": "\u0633\u0631\u0632\u0645\u06cc\u0646 \u062c\u0646\u0648\u0628\u06cc \u0641\u0631\u0627\u0646\u0633\u06cc\u0633\u06cc\u06c1 \u0648 \u0627\u0646\u0679\u0627\u0631\u06a9\u0679\u06cc\u06a9\u0627"
             },
             "zho": {
-                "official": "\u6cd5\u56fd\u5357\u90e8\u548c\u5357\u6781\u571f\u5730",
-                "common": "\u6cd5\u56fd\u5357\u90e8\u548c\u5357\u6781\u571f\u5730"
+                "official": "\u6cd5\u5c5e\u5357\u90e8\u548c\u5357\u6781\u9886\u5730",
+                "common": "\u6cd5\u5c5e\u5357\u90e8\u548c\u5357\u6781\u9886\u5730"
             }
         },
         "latlng": [
@@ -2743,8 +2743,8 @@
                 "common": "Aserbaid\u017eaan"
             },
             "fin": {
-                "official": "Azerbaidzanin tasavalta",
-                "common": "Azerbaidzan"
+                "official": "Azerbaid\u017eanin tasavalta",
+                "common": "Azerbaid\u017ean"
             },
             "fra": {
                 "official": "R\u00e9publique d'Azerba\u00efdjan",
@@ -3890,7 +3890,8 @@
             }
         },
         "tld": [
-            ".bh"
+            ".bh",
+            ".\u0627\u0644\u0628\u062d\u0631\u064a\u0646"
         ],
         "cca2": "BH",
         "ccn3": "048",
@@ -3903,7 +3904,7 @@
         "currencies": {
             "BHD": {
                 "name": "Bahraini dinar",
-                "symbol": ".\u062f.\u0628"
+                "symbol": "\u062f.\u0628"
             }
         },
         "idd": {
@@ -4903,7 +4904,7 @@
             "common": "Belize",
             "official": "Belize",
             "native": {
-                "bjz": {
+                "bzj": {
                     "official": "Belize",
                     "common": "Belize"
                 },
@@ -4949,7 +4950,7 @@
         "region": "Americas",
         "subregion": "Central America",
         "languages": {
-            "bjz": "Belizean Creole",
+            "bzj": "Belizean Creole",
             "eng": "English",
             "spa": "Spanish"
         },
@@ -5434,6 +5435,10 @@
             "common": "Caribbean Netherlands",
             "official": "Bonaire, Sint Eustatius and Saba",
             "native": {
+                "eng": {
+                    "official": "Bonaire, Sint Eustatius and Saba",
+                    "common": "Caribbean Netherlands"
+                },
                 "nld": {
                     "official": "Bonaire, Sint Eustatius en Saba",
                     "common": "Caribisch Nederland"
@@ -5578,8 +5583,8 @@
                 "common": "\u06a9\u06cc\u0631\u06cc\u0628\u06cc\u0646 \u0646\u06cc\u062f\u0631\u0644\u06cc\u0646\u0688\u0632"
             },
             "zho": {
-                "official": "\u8377\u862d\u52a0\u52d2\u6bd4\u5340",
-                "common": "\u8377\u862d\u52a0\u52d2\u6bd4\u5340"
+                "official": "\u535a\u7eb3\u5c14\u3001\u5723\u4fc4\u65af\u5854\u4f11\u65af\u548c\u8428\u5df4",
+                "common": "\u8377\u5170\u52a0\u52d2\u6bd4\u533a"
             }
         },
         "latlng": [
@@ -5589,7 +5594,7 @@
         "landlocked": false,
         "borders": [],
         "area": 328,
-        "flag": "",
+        "flag": "\ud83c\udde7\ud83c\uddf6",
         "demonyms": {
             "eng": {
                 "f": "Dutch",
@@ -6827,6 +6832,7 @@
                 "236",
                 "249",
                 "250",
+                "257",
                 "263",
                 "289",
                 "306",
@@ -7158,8 +7164,8 @@
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u06a9\u0648\u06a9\u0648\u0633"
             },
             "zho": {
-                "official": "\u79d1\u79d1\u65af",
-                "common": "\u79d1\u79d1\u65af"
+                "official": "\u79d1\u79d1\u65af\uff08\u57fa\u6797\uff09\u7fa4\u5c9b",
+                "common": "\u79d1\u79d1\u65af\uff08\u57fa\u6797\uff09\u7fa4\u5c9b"
             }
         },
         "latlng": [
@@ -10565,8 +10571,8 @@
                 "common": "Djibouti"
             },
             "fin": {
-                "official": "Dijiboutin tasavalta",
-                "common": "Dijibouti"
+                "official": "Djiboutin tasavalta",
+                "common": "Djibouti"
             },
             "fra": {
                 "official": "R\u00e9publique de Djibouti",
@@ -10806,8 +10812,8 @@
                 "common": "\u0688\u0648\u0645\u06cc\u0646\u06cc\u06a9\u0627"
             },
             "zho": {
-                "official": "\u591a\u7c73\u5c3c\u52a0\u5171\u548c\u56fd",
-                "common": "\u591a\u7c73\u5c3c\u52a0"
+                "official": "\u591a\u7c73\u5c3c\u514b\u56fd",
+                "common": "\u591a\u7c73\u5c3c\u514b"
             }
         },
         "latlng": [
@@ -11137,8 +11143,8 @@
                 "common": "\u0688\u0648\u0645\u06cc\u0646\u06cc\u06a9\u0646"
             },
             "zho": {
-                "official": "\u591a\u660e\u5c3c\u52a0\u5171\u548c\u56fd",
-                "common": "\u591a\u660e\u5c3c\u52a0"
+                "official": "\u591a\u7c73\u5c3c\u52a0\u5171\u548c\u56fd",
+                "common": "\u591a\u7c73\u5c3c\u52a0"
             }
         },
         "latlng": [
@@ -12968,8 +12974,8 @@
                 "common": "Falklandi saared"
             },
             "fin": {
-                "official": "Falkandinsaaret",
-                "common": "Falkandinsaaret"
+                "official": "Falklandinsaaret",
+                "common": "Falklandinsaaret"
             },
             "fra": {
                 "official": "\u00celes Malouines",
@@ -13432,7 +13438,12 @@
         "status": "officially-assigned",
         "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
-        "currencies": {},
+        "currencies": {
+            "USD": {
+                "name": "United States dollar",
+                "symbol": "$"
+            }
+        },
         "idd": {
             "root": "+6",
             "suffixes": [
@@ -14084,9 +14095,9 @@
                     "official": "Bailliage de Guernesey",
                     "common": "Guernesey"
                 },
-                "nfr": {
-                    "official": "Dg\u00e8rn\u00e9siais",
-                    "common": "Dg\u00e8rn\u00e9siais"
+                "nrf": {
+                    "official": "Bailliage d\u00e9 Guern\u00e9si",
+                    "common": "Guern\u00e9si"
                 }
             }
         },
@@ -14130,7 +14141,7 @@
         "languages": {
             "eng": "English",
             "fra": "French",
-            "nfr": "Guern\u00e9siais"
+            "nrf": "Guern\u00e9siais"
         },
         "translations": {
             "ara": {
@@ -15829,8 +15840,8 @@
                 "common": "Gr\u00f6\u00f6nimaa"
             },
             "fin": {
-                "official": "Gro\u00f6nlanti",
-                "common": "Gro\u00f6nlanti"
+                "official": "Gr\u00f6nlanti",
+                "common": "Gr\u00f6nlanti"
             },
             "fra": {
                 "official": "Groenland",
@@ -16499,8 +16510,8 @@
                 "common": "Guyana"
             },
             "fin": {
-                "official": "Guayanan osuustoiminnallinen tasavalta",
-                "common": "Guayana"
+                "official": "Guyanan osuustoiminnallinen tasavalta",
+                "common": "Guyana"
             },
             "fra": {
                 "official": "R\u00e9publique coop\u00e9rative de Guyana",
@@ -18646,18 +18657,19 @@
                     "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0639\u0631\u0627\u0642",
                     "common": "\u0627\u0644\u0639\u0631\u0627\u0642"
                 },
-                "arc": {
-                    "official": "\u0729\u0718\u073c\u071b\u0722\u0735\u0710 \u0710\u071d\u073c\u072a\u0732\u0729",
-                    "common": "\u0729\u0718\u073c\u071b\u0722\u0735\u0710"
-                },
                 "ckb": {
                     "official": "\u06a9\u06c6\u0645\u0627\u0631\u06cc \u0639\u06ce\u0631\u0627\u0642",
                     "common": "\u0639\u06ce\u0631\u0627\u0642"
+                },
+                "syr": {
+                    "official": "\u0729\u0718\u073c\u071b\u0722\u0735\u0710 \u0710\u071d\u073c\u072a\u0732\u0729",
+                    "common": "\u0710\u071d\u073c\u072a\u0732\u0729"
                 }
             }
         },
         "tld": [
-            ".iq"
+            ".iq",
+            ".\u0639\u0631\u0627\u0642"
         ],
         "cca2": "IQ",
         "ccn3": "368",
@@ -18670,7 +18682,7 @@
         "currencies": {
             "IQD": {
                 "name": "Iraqi dinar",
-                "symbol": "\u0639.\u062f"
+                "symbol": "\u062f.\u0639"
             }
         },
         "idd": {
@@ -18691,8 +18703,8 @@
         "subregion": "Western Asia",
         "languages": {
             "ara": "Arabic",
-            "arc": "Aramaic",
-            "ckb": "Sorani"
+            "ckb": "Sorani",
+            "syr": "Syriac"
         },
         "translations": {
             "ara": {
@@ -19364,6 +19376,7 @@
         "idd": {
             "root": "+1",
             "suffixes": [
+                "658",
                 "876"
             ]
         },
@@ -19745,7 +19758,7 @@
                 "common": "Jordaania"
             },
             "fin": {
-                "official": "Jordanian ha\u0161emiittinen kunigaskunta",
+                "official": "Jordanian ha\u0161emiittinen kuningaskunta",
                 "common": "Jordania"
             },
             "fra": {
@@ -22095,7 +22108,7 @@
         "currencies": {
             "LYD": {
                 "name": "Libyan dinar",
-                "symbol": "\u0644.\u062f"
+                "symbol": "\u062f.\u0644"
             }
         },
         "idd": {
@@ -22472,8 +22485,8 @@
                 "common": "Liechtenstein"
             },
             "fin": {
-                "official": "Liechensteinin ruhtinaskunta",
-                "common": "Liechenstein"
+                "official": "Liechtensteinin ruhtinaskunta",
+                "common": "Liechtenstein"
             },
             "fra": {
                 "official": "Principaut\u00e9 du Liechtenstein",
@@ -25099,8 +25112,8 @@
                 "common": "\u0634\u0645\u0627\u0644\u06cc \u0645\u0642\u062f\u0648\u0646\u06cc\u06c1"
             },
             "zho": {
-                "official": "\u5317\u99ac\u5176\u9813\u5171\u548c\u570b",
-                "common": "\u5317\u99ac\u5176\u9813"
+                "official": "\u5317\u9a6c\u5176\u987f\u5171\u548c\u56fd",
+                "common": "\u5317\u9a6c\u5176\u987f"
             }
         },
         "latlng": [
@@ -26331,7 +26344,8 @@
             }
         },
         "tld": [
-            ".mr"
+            ".mr",
+            ".\u0645\u0648\u0631\u064a\u062a\u0627\u0646\u064a\u0627"
         ],
         "cca2": "MR",
         "ccn3": "478",
@@ -27514,15 +27528,15 @@
                     "official": "Republic of Namibia",
                     "common": "Namibia"
                 },
-                "hgm": {
-                    "official": "Republic of Namibia",
-                    "common": "Namibia"
-                },
                 "kwn": {
                     "official": "Republic of Namibia",
                     "common": "Namibia"
                 },
                 "loz": {
+                    "official": "Republic of Namibia",
+                    "common": "Namibia"
+                },
+                "naq": {
                     "official": "Republic of Namibia",
                     "common": "Namibia"
                 },
@@ -27578,9 +27592,9 @@
             "deu": "German",
             "eng": "English",
             "her": "Herero",
-            "hgm": "Khoekhoe",
             "kwn": "Kwangali",
             "loz": "Lozi",
+            "naq": "Khoekhoe",
             "ndo": "Ndonga",
             "tsn": "Tswana"
         },
@@ -29584,7 +29598,8 @@
             }
         },
         "tld": [
-            ".om"
+            ".om",
+            ".\u0639\u0645\u0627\u0646"
         ],
         "cca2": "OM",
         "ccn3": "512",
@@ -30847,7 +30862,7 @@
                 "common": "Paapua Uus-Guinea"
             },
             "fin": {
-                "official": "Papua-Uuden-Guinean Itsen\u00e4inen valtio",
+                "official": "Papua-Uuden-Guinean itsen\u00e4inen valtio",
                 "common": "Papua-Uusi-Guinea"
             },
             "fra": {
@@ -33199,7 +33214,8 @@
             }
         },
         "tld": [
-            ".sd"
+            ".sd",
+            ".\u0633\u0648\u062f\u0627\u0646"
         ],
         "cca2": "SD",
         "ccn3": "729",
@@ -34015,8 +34031,8 @@
                 "common": "\u0633\u0648\u0627\u0644\u0628\u0627\u0631\u0688 \u0627\u0648\u0631 \u062c\u0627\u0646 \u0645\u06cc\u0626\u0646"
             },
             "zho": {
-                "official": "\u65af\u74e6\u5c14\u5df4\u7279",
-                "common": "\u65af\u74e6\u5c14\u5df4\u7279"
+                "official": "\u65af\u74e6\u5c14\u5df4\u548c\u626c\u9a6c\u5ef6",
+                "common": "\u65af\u74e6\u5c14\u5df4\u548c\u626c\u9a6c\u5ef6"
             }
         },
         "latlng": [
@@ -35453,8 +35469,8 @@
                 "common": "S\u00e3o Tom\u00e9 ja Pr\u00edncipe"
             },
             "fin": {
-                "official": "S\u00e3o Tom\u00e9 ja Pr\u00edncipen demokraattinen tasavalta",
-                "common": "S\u00e3o T\u00e9me ja Pr\u00edncipe"
+                "official": "S\u00e3o Tom\u00e9n ja Pr\u00edncipen demokraattinen tasavalta",
+                "common": "S\u00e3o Tom\u00e9 ja Pr\u00edncipe"
             },
             "fra": {
                 "official": "R\u00e9publique d\u00e9mocratique de S\u00e3o Tom\u00e9 et Pr\u00edncipe",
@@ -36992,8 +37008,8 @@
                 "common": "Turks ja Caicos"
             },
             "fin": {
-                "official": "Turks-ja Caicossaaret",
-                "common": "Turks-ja Caicossaaret"
+                "official": "Turks- ja Caicossaaret",
+                "common": "Turks- ja Caicossaaret"
             },
             "fra": {
                 "official": "\u00celes Turques et Ca\u00efques",
@@ -38644,7 +38660,8 @@
             }
         },
         "tld": [
-            ".tn"
+            ".tn",
+            ".\u062a\u0648\u0646\u0633"
         ],
         "cca2": "TN",
         "ccn3": "788",
@@ -39868,9 +39885,9 @@
             }
         },
         "idd": {
-            "root": "+2",
+            "root": "+1",
             "suffixes": [
-                "68"
+                "808"
             ]
         },
         "capital": [],
@@ -40223,6 +40240,7 @@
                 "229",
                 "231",
                 "234",
+                "235",
                 "239",
                 "240",
                 "248",
@@ -40262,9 +40280,11 @@
                 "320",
                 "321",
                 "323",
+                "324",
                 "325",
                 "326",
                 "327",
+                "329",
                 "330",
                 "331",
                 "332",
@@ -40275,11 +40295,16 @@
                 "341",
                 "346",
                 "347",
+                "350",
                 "351",
                 "352",
+                "353",
+                "357",
                 "360",
                 "361",
+                "363",
                 "364",
+                "369",
                 "380",
                 "385",
                 "386",
@@ -40305,21 +40330,27 @@
                 "432",
                 "434",
                 "435",
+                "436",
                 "440",
                 "442",
                 "443",
                 "445",
                 "447",
                 "448",
+                "457",
                 "458",
                 "463",
                 "464",
+                "465",
                 "469",
                 "470",
+                "471",
+                "472",
                 "475",
                 "478",
                 "479",
                 "480",
+                "483",
                 "484",
                 "500",
                 "501",
@@ -40411,7 +40442,9 @@
                 "618",
                 "619",
                 "620",
+                "621",
                 "623",
+                "624",
                 "626",
                 "628",
                 "629",
@@ -40420,6 +40453,7 @@
                 "636",
                 "640",
                 "641",
+                "645",
                 "646",
                 "650",
                 "651",
@@ -40436,6 +40470,7 @@
                 "680",
                 "681",
                 "682",
+                "686",
                 "689",
                 "700",
                 "701",
@@ -40459,14 +40494,18 @@
                 "725",
                 "726",
                 "727",
+                "728",
+                "729",
                 "730",
                 "731",
                 "732",
                 "734",
                 "737",
+                "738",
                 "740",
                 "743",
                 "747",
+                "748",
                 "754",
                 "757",
                 "760",
@@ -40500,11 +40539,14 @@
                 "817",
                 "818",
                 "820",
+                "821",
                 "826",
                 "828",
                 "830",
                 "831",
                 "832",
+                "835",
+                "837",
                 "838",
                 "839",
                 "840",
@@ -40519,6 +40561,7 @@
                 "858",
                 "859",
                 "860",
+                "861",
                 "862",
                 "863",
                 "864",
@@ -40543,6 +40586,7 @@
                 "918",
                 "919",
                 "920",
+                "924",
                 "925",
                 "928",
                 "929",
@@ -40912,7 +40956,7 @@
         "cioc": "",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
+        "unMember": false,
         "unRegionalGroup": "",
         "currencies": {
             "EUR": {
@@ -41294,7 +41338,7 @@
                 "common": "Venezuela"
             },
             "fin": {
-                "official": "Venezuelan bolivariaainen tasavalta",
+                "official": "Venezuelan bolivariaaninen tasavalta",
                 "common": "Venezuela"
             },
             "fra": {
